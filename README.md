@@ -36,3 +36,7 @@ Staff means Manage Server and Manage Roles. Nobody can bind a role at or above t
 ## Development
 
 Node 24 runs the TypeScript directly. `npm test` runs the tests and `npm run check` the type checker. `src/admin.ts` holds the rules shared by the commands and the website, and `web/` is the setup page. Data lives in `state/verify.db`.
+
+## License
+
+[MIT](LICENSE)
